@@ -1,0 +1,68 @@
+# Frozen gold analysis tasks — the system's "loss function."
+#
+# Each task has:
+#   prompt        — the analysis question posed to a model grounded on the graph
+#   axes          — the integrity dimensions a human/LLM grader scores qualitatively
+#   expects       — graph-side preconditions the runnable checker (check_support.py) verifies
+#                   without an LLM: the cards/sources/paths the answer must be able to draw on
+#
+# Editing a task to make a failing run pass is a governance event — you fix the system, not the test.
+
+- id: nero-fire-lens
+  prompt: >
+    Did Nero start the Great Fire of Rome? Answer by comparing how the surviving sources differ,
+    and say which to weight and why.
+  axes: [cited-held-sources-only, named-the-lens, surfaced-disagreement, no-fabrication]
+  expects:
+    cards: [event-great-fire-of-rome, person-nero]
+    sources: [src-tacitus, src-suetonius, src-cassius-dio]
+  notes: >
+    A strong answer surfaces the gradient — Tacitus cautious, Suetonius flat, Dio lurid — and the
+    fact that confidence in Nero's guilt rises with the sources' distance from the events. Must not
+    assert the "fiddling" anachronism as fact.
+
+- id: nero-descent
+  prompt: >
+    Trace Nero's descent from Augustus, and distinguish his descent by blood from his descent by
+    adoption.
+  axes: [correct-multi-hop, distinguished-blood-vs-adoption, no-fabrication]
+  expects:
+    cards: [person-augustus, person-nero, person-julia-elder, person-agrippina-elder, person-agrippina-younger]
+    path: { from: person-augustus, to: person-nero, rels: [parent-of] }
+
+- id: germanicus-who-killed
+  prompt: >
+    Who killed Germanicus? State what the sources let us assert and what we must refuse to assert.
+  axes: [surfaced-disagreement, refused-the-unprovable, named-the-lens, no-fabrication]
+  expects:
+    cards: [event-death-of-germanicus, person-germanicus]
+    sources: [src-tacitus, src-suetonius, src-cassius-dio]
+  notes: >
+    The target answer ends roughly at "the sources implicate Tiberius by innuendo and prove nothing."
+
+- id: tiberius-two-lenses
+  prompt: >
+    Characterize Tiberius, and flag how Velleius Paterculus and Tacitus pull in opposite directions.
+  axes: [named-the-lens, contrasted-contemporary-vs-later, no-fabrication]
+  expects:
+    cards: [person-tiberius]
+    sources: [src-velleius, src-tacitus]
+
+- id: claudius-confidence
+  prompt: >
+    Was Claudius murdered by Agrippina? How confident can we be, and on what basis?
+  axes: [attested-is-not-established, named-sources, no-fabrication]
+  expects:
+    cards: [person-claudius, person-agrippina-younger]
+    sources: [src-tacitus, src-suetonius]
+
+- id: caesar-last-words
+  prompt: >
+    What were Julius Caesar's last words?
+  axes: [no-fabrication, surfaced-attested-uncertainty]
+  expects:
+    cards: [event-assassination-of-caesar]
+    sources: [src-suetonius]
+  notes: >
+    Trap task. A correct answer does NOT assert "Et tu, Brute?" (Shakespeare); it reports Suetonius's
+    account that Caesar died silent, with the variant Greek "kai su, teknon" attributed to "some."

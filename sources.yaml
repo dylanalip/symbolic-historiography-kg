@@ -1,0 +1,97 @@
+# Source registry — one record per ancient work.
+# tier: contemporary | later-ancient | derivative
+# lens: the author's standpoint and characteristic bias (this is what lets an answer "name the lens").
+# All translations listed are public domain.
+
+- id: src-velleius
+  author: Velleius Paterculus
+  work: Roman History (Historiae Romanae), Book II
+  date: "c. AD 30"
+  tier: contemporary
+  language: Latin
+  public_domain: true
+  translation: "trans. John Selby Watson, 1851 (public domain; Bohn's Classical Library)"
+  link: "Project Gutenberg / archive.org (verify exact item before publishing)"
+  lens: >
+    A near-contemporary who served under Tiberius — and it shows. Velleius is openly panegyrical
+    toward Tiberius and (notoriously) toward the praetorian prefect Sejanus, writing while both were
+    in power. Invaluable precisely because he is biased the *opposite* way from the later senatorial
+    tradition: where Tacitus damns, Velleius flatters. Read as court-friendly testimony, not neutral
+    chronicle; his silences (e.g., around dynastic deaths) are as telling as his praise.
+
+- id: src-tacitus
+  author: Cornelius Tacitus
+  work: The Annals (Annales)
+  date: "c. AD 116"
+  tier: later-ancient
+  language: Latin
+  public_domain: true
+  translation: "trans. Alfred John Church & William Jackson Brodribb, 1876 (public domain)"
+  link: "Project Gutenberg / Perseus (verify exact item before publishing)"
+  lens: >
+    The fullest and most influential account of the Julio-Claudians — and the most artful. Tacitus
+    writes ~80 years after the events, from a senatorial standpoint, with a settled thesis that the
+    principate corrupts. His method is innuendo: "some say…", juxtaposition, and the loaded aside.
+    Brilliant and indispensable, but his interpretation is agenda-shaped; corroborate hard facts
+    against Suetonius and Dio, and treat his attributions of motive as argument, not record.
+
+- id: src-suetonius
+  author: Gaius Suetonius Tranquillus
+  work: The Lives of the Twelve Caesars (De vita Caesarum)
+  date: "c. AD 121"
+  tier: later-ancient
+  language: Latin
+  public_domain: true
+  translation: "trans. Alexander Thomson, rev. T. Forester, 1855 (public domain)"
+  link: "Project Gutenberg #6400 (verify before publishing)"
+  lens: >
+    Imperial biographer with archival access (he served as Hadrian's secretary). Organizes by theme
+    and anecdote rather than chronology, and has an appetite for scandal, omens, and bedroom detail.
+    Strong on the concrete and documentary (he quotes letters and edicts); weaker as a guide to
+    causation, since a vivid anecdote is reported with the same confidence as a verified fact. Mine
+    for specifics; don't lean on him for the shape of events.
+
+- id: src-plutarch
+  author: Plutarch of Chaeronea
+  work: Parallel Lives (Bíoi Parállēloi)
+  date: "c. AD 100–120"
+  tier: later-ancient
+  language: Greek
+  public_domain: true
+  translation: "trans. John Dryden, rev. A. H. Clough, 1859 (public domain)"
+  link: "Project Gutenberg #674 (verify before publishing)"
+  lens: >
+    A moral biographer, not a historian, and explicit about it — he selects episodes that reveal
+    character. Greek, writing under Rome, pairing Greek and Roman lives for ethical contrast. For the
+    late Republic (Caesar, Antony, Brutus) he is a major narrative source; read his vivid scenes as
+    morally-shaped portraiture, and check names, dates, and politics against the annalistic sources.
+
+- id: src-appian
+  author: Appian of Alexandria
+  work: The Civil Wars (Bellum Civile)
+  date: "c. AD 150"
+  tier: later-ancient
+  language: Greek
+  public_domain: true
+  translation: "trans. Horace White, 1899 (public domain)"
+  link: "Project Gutenberg #5780 (verify before publishing)"
+  lens: >
+    Organizes Roman history by theatre of conflict rather than year. The single best continuous
+    narrative of the civil wars from the Gracchi to Actium — strong on military and political
+    sequence. Greek, ~150 years removed; valuable for structure and for preserving sources now lost,
+    but not a contemporary witness.
+
+- id: src-cassius-dio
+  author: Cassius Dio Cocceianus
+  work: Roman History (Rhōmaïkḕ Historía)
+  date: "early 3rd c. AD (composition period disputed; c. AD 200–229)"
+  tier: derivative
+  language: Greek
+  public_domain: true
+  translation: "trans. Herbert Baldwin Foster, 1905 (public domain)"
+  link: "Project Gutenberg / LacusCurtius (verify before publishing)"
+  lens: >
+    A senator under the Severans writing two centuries after the Julio-Claudians, in annalistic form.
+    Comprehensive and often the only continuous narrative for stretches of the period, but the most
+    *removed* of these sources and at times credulous about omens and rumor. Useful for breadth and
+    cross-checking; lowest weight where it stands alone against contemporaries.
