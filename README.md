@@ -53,7 +53,11 @@ src/mcp_server.py   read-only MCP tools wrapping the engine
 src/validate.py     fail-closed integrity gates
 eval/           frozen gold analysis tasks + a runnable graph-support checker
 ARCHITECTURE.md     the design and the reasoning behind it
+docs/DECISIONS.md   architecture decision records — the choices and what was rejected
+docs/STANDARDS.md   the engineering & data-governance standards this repo conforms to
 CASE_STUDY_governed_corpus.md   how this scales to a culturally-governed corpus (CARE/OCAP) — design, not data
+REFINEMENT_LOG.md   append-only log of evidence-driven changes (incl. the accuracy review)
+CHANGELOG.md        version history
 LIMITATIONS.md      what this seed graph is and isn't (it dogfoods its own no-fabrication rule)
 ```
 
@@ -63,5 +67,9 @@ Every card rests on a named public-domain source and marks what the sources *don
 than inventing a resolution. This is a **seed** graph — a deliberately bounded slice (the
 Julio-Claudian line and a handful of marquee contested events), designed to be extended. See
 `LIMITATIONS.md`.
+
+The design *process* is part of the artifact: the decisions behind it (and what was rejected) are in
+`docs/DECISIONS.md`, the standards it's built to in `docs/STANDARDS.md`, and the evidence-driven
+revisions — including an adversarial historical-accuracy review — in `REFINEMENT_LOG.md`.
 
 *License: code under MIT; source texts are public domain (translations noted in `sources.yaml`).*

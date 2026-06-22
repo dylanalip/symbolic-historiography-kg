@@ -1,7 +1,7 @@
 # Source registry — one record per ancient work.
 # tier: contemporary | later-ancient | derivative
 # lens: the author's standpoint and characteristic bias (this is what lets an answer "name the lens").
-# All translations listed are public domain.
+# All translations listed are public domain; links point to verified public-domain online editions.
 
 - id: src-velleius
   author: Velleius Paterculus
@@ -10,8 +10,8 @@
   tier: contemporary
   language: Latin
   public_domain: true
-  translation: "trans. John Selby Watson, 1851 (public domain; Bohn's Classical Library)"
-  link: "Project Gutenberg / archive.org (verify exact item before publishing)"
+  translation: "trans. Frederick W. Shipley, 1924 (Loeb Classical Library; public domain)"
+  link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Velleius_Paterculus/home.html"
   lens: >
     A near-contemporary who served under Tiberius — and it shows. Velleius is openly panegyrical
     toward Tiberius and (notoriously) toward the praetorian prefect Sejanus, writing while both were
@@ -27,7 +27,7 @@
   language: Latin
   public_domain: true
   translation: "trans. Alfred John Church & William Jackson Brodribb, 1876 (public domain)"
-  link: "Project Gutenberg / Perseus (verify exact item before publishing)"
+  link: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078"
   lens: >
     The fullest and most influential account of the Julio-Claudians — and the most artful. Tacitus
     writes ~80 years after the events, from a senatorial standpoint, with a settled thesis that the
@@ -43,7 +43,7 @@
   language: Latin
   public_domain: true
   translation: "trans. Alexander Thomson, rev. T. Forester, 1855 (public domain)"
-  link: "Project Gutenberg #6400 (verify before publishing)"
+  link: "https://www.gutenberg.org/ebooks/6400"
   lens: >
     Imperial biographer with archival access (he served as Hadrian's secretary). Organizes by theme
     and anecdote rather than chronology, and has an appetite for scandal, omens, and bedroom detail.
@@ -59,7 +59,7 @@
   language: Greek
   public_domain: true
   translation: "trans. John Dryden, rev. A. H. Clough, 1859 (public domain)"
-  link: "Project Gutenberg #674 (verify before publishing)"
+  link: "https://www.gutenberg.org/ebooks/674"
   lens: >
     A moral biographer, not a historian, and explicit about it — he selects episodes that reveal
     character. Greek, writing under Rome, pairing Greek and Roman lives for ethical contrast. For the
@@ -74,7 +74,7 @@
   language: Greek
   public_domain: true
   translation: "trans. Horace White, 1899 (public domain)"
-  link: "Project Gutenberg #5780 (verify before publishing)"
+  link: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0232"
   lens: >
     Organizes Roman history by theatre of conflict rather than year. The single best continuous
     narrative of the civil wars from the Gracchi to Actium — strong on military and political
@@ -88,8 +88,8 @@
   tier: derivative
   language: Greek
   public_domain: true
-  translation: "trans. Herbert Baldwin Foster, 1905 (public domain)"
-  link: "Project Gutenberg / LacusCurtius (verify before publishing)"
+  translation: "trans. Earnest Cary, on the basis of H. B. Foster (Loeb, 1914–1927; public domain)"
+  link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html"
   lens: >
     A senator under the Severans writing two centuries after the Julio-Claudians, in annalistic form.
     Comprehensive and often the only continuous narrative for stretches of the period, but the most
